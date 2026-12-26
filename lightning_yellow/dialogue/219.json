@@ -1,0 +1,9 @@
+
+{
+    "archive": 219,
+    "description": "Professor Oak's new-game introduction",
+    "encryption_key": "0xf2d0",
+    "messages": {
+        "6": "Sorry to keep you waiting!\\rWelcome to the world of Pokémon!\\rMy name is Professor Oak.\\rI am a Pokémon researcher from\\nPallet Town in the Kanto region.\\rBefore your adventure begins,\\nthere are a few things you should\\fknow about this world!\\r"
+    }
+}
